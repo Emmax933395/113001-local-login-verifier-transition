@@ -1,0 +1,34 @@
+[
+  {
+    "id": "desk",
+    "profiles": [
+      "profile-low",
+      "profile-high"
+    ],
+    "generations": {
+      "account-f1": 4
+    },
+    "observed_at": 15
+  },
+  {
+    "id": "branch-a",
+    "profiles": [
+      "profile-low"
+    ],
+    "generations": {
+      "account-f1": 4
+    },
+    "observed_at": 14
+  },
+  {
+    "id": "branch-b",
+    "profiles": [
+      "profile-low",
+      "profile-high"
+    ],
+    "generations": {
+      "account-f1": 4
+    },
+    "observed_at": 13
+  }
+]

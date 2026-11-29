@@ -1,0 +1,17 @@
+[
+  {
+    "id": "branch-session",
+    "account": "account-f1",
+    "terminal": "branch-a",
+    "level": "ordinary",
+    "until": 65
+  },
+  {
+    "id": "signed-a",
+    "account": "account-f1",
+    "terminal": "branch-a",
+    "generation": 4,
+    "action": "sign",
+    "at": 21
+  }
+]

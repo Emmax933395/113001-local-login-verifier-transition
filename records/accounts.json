@@ -1,0 +1,32 @@
+[
+  {
+    "id": "account-f1",
+    "display": "小卫",
+    "person": "f1",
+    "generation": 4,
+    "profile": "profile-low",
+    "salt_hex": "72357b95de0a25d97a1f3b3dd4e0510d",
+    "verifier_hex": "71aea3527e3382fa6bf42002490f9a9bfe3a5b5fd4a88d53d8adfd3dcf56e327",
+    "synthetic_sample": "sample-password-f1"
+  },
+  {
+    "id": "account-f2",
+    "display": "小卫",
+    "person": "f2",
+    "generation": 1,
+    "profile": "profile-high",
+    "salt_hex": "5fe2e8a2f4e9a63f189723745a14a195",
+    "verifier_hex": "7e843b53f20157ef2bf9415183437c5d625b541854df51548bf1dc1b3fda5a28",
+    "synthetic_sample": "sample-password-f2"
+  },
+  {
+    "id": "profile-low",
+    "algorithm": "PBKDF2-HMAC-SHA256",
+    "iterations": 600000
+  },
+  {
+    "id": "profile-high",
+    "algorithm": "PBKDF2-HMAC-SHA256",
+    "iterations": 800000
+  }
+]
