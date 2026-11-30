@@ -16,3 +16,22 @@ python3 inspect_records.py
 ```
 
 查看单个来源可用 `--source`，切换一组资料目录可用 `--directory`。这个入口仅核对已经提供的记录编号。
+
+## 口令校验切换
+
+`access_transition.py` 用上面两份口令样本和两套已批准参数演示过渡：
+
+- `authenticate` 只按该终端已收到的参数与已观察到的代核对当前记录；观察不到当前
+  记录的分点暂停该账号新登录（`stale` / `profile-unsupported`）。
+- `begin_upgrade` 必须先通过当前口令校验；`complete_upgrade` 若发现账号已被
+  另一端的口令变更推进，则返回 `superseded`，不覆盖新记录。
+- `change_password` 成立即取代旧校验记录；`acknowledge` 只让本端接受新代，
+  不影响其他端能接的请求。`deliver_profile` 模拟分点过后收到新参数配置。
+- 尚有效的普通会话仍可用 `request(..., 'view', now)` 查看公开排班；`sign` 与
+  `register` 须再次核验当前口令，未同步时返回 `pending-sync`，需要重新登录时
+  返回 `relogin-required`。
+- 变更前的签认事实保留在 `signed_facts`；`pending_confirmations` 与
+  `confirm` 供主管办理同步确认和登记补办。
+- `audit_view` 只给出待迁移终端、参数版本和可继续办理的入口，不含校验值、盐或口令。
+
+账号归属只按账号记录中的 `person`；两个显示名相同但 `person` 不同的档案不会合并。
